@@ -1,0 +1,9 @@
+[submodule "external/meson_toolchains"]
+	path = external/meson_toolchains
+	url = https://github.com/uyjulian/meson_toolchains.git
+[submodule "external/dokany"]
+	path = external/dokany
+	url = https://github.com/dokan-dev/dokany
+[submodule "external/ps2sdk"]
+	path = external/ps2sdk
+	url = https://github.com/ps2dev/ps2sdk.git

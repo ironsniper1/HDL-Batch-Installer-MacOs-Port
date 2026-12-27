@@ -1,0 +1,108 @@
+diff -ru a/hdl_dump.c b/hdl_dump.c
+--- a/hdl_dump.c	2026-12-26 19:41:12
++++ b/hdl_dump.c	2026-12-26 19:41:13
+@@ -55,6 +55,10 @@
+ #include "hio.h"
+ #include "dict.h"
+ #include "net_io.h"
++#if defined(__APPLE__)
++#include <errno.h>
++#include "mac_disks.h"
++#endif
+ 
+ #if defined(_BUILD_WIN32)
+ #define UNBOLD       ""
+@@ -1764,6 +1768,33 @@
+     exit(100);
+ }
+ 
++#if defined(__APPLE__)
++/* same output format as the Windows version */
++static int
++query_devices(const dict_t *config)
++{
++    static mac_disk_t disks[MAC_MAX_DISKS];
++    int i, count = mac_list_disks(disks, MAC_MAX_DISKS);
++    (void)config;
++    if (count < 0)
++        return (RET_ERR);
++    fprintf(stdout, "Hard drives:\n");
++    for (i = 0; i < count; ++i) {
++        osal_handle_t device;
++        fprintf(stdout, "\thdd%d: ", disks[i].number);
++        if (osal_open(disks[i].path, &device, 1) == OSAL_OK) {
++            fprintf(stdout, "%lu MB", (unsigned long)(disks[i].size / 1024 / 1024));
++            fprintf(stdout, "%s\n", is_apa_partitioned(device) == RET_OK ? ", formatted Playstation 2 HDD" : "");
++            (void)osal_close(&device);
++        } else
++            fprintf(stdout, "%s\n", strerror(errno));
++    }
++    return (RET_OK);
++}
++#endif
++
++
++/**************************************************************/
+ static void
+ map_device_name_or_exit(const char *input,
+                         /*@out@*/ char output[MAX_PATH])
+@@ -1980,7 +2011,7 @@
+         if (0)
+             ;
+ 
+-#if defined(_BUILD_WIN32)
++#if defined(_BUILD_WIN32) || defined(__APPLE__)
+         else if (caseless_compare(command_name, CMD_QUERY)) { /* show all devices */
+             handle_result_and_exit(query_devices(config), NULL, NULL);
+         }
+diff -ru a/osal_unix.c b/osal_unix.c
+--- a/osal_unix.c	2026-12-26 19:41:12
++++ b/osal_unix.c	2026-12-26 19:41:13
+@@ -32,7 +32,11 @@
+ #if defined(__APPLE__) || defined(__FreeBSD__)
+ /* patch for MacOS X + external USB HDD box by G.S. */
+ #include <sys/disk.h>
++#include <sys/ioctl.h>
+ #endif
++#if defined(__APPLE__)
++#include "mac_disks.h"
++#endif
+ #include <fcntl.h>
+ #include "retcodes.h"
+ #include "osal.h"
+@@ -297,6 +301,10 @@
+ int /* OSAL_OK, OSAL_ERR */
+ osal_close(osal_handle_t *handle)
+ {
++#if defined(__APPLE__)
++    /* flush the drive's own write cache; fails harmlessly on regular files */
++    (void)ioctl(handle->desc, DKIOCSYNCHRONIZECACHE);
++#endif
+     return (close(handle->desc) == -1 ? OSAL_ERR : OSAL_OK);
+ }
+ 
+@@ -400,6 +408,18 @@
+ osal_map_device_name(const char *input,
+                      char output[MAX_PATH])
+ {
++#if defined(__APPLE__)
++    /* "hddN:" and /dev names: only disks that mac_disks.c considers safe */
++    int disk_number = mac_parse_disk_number(input);
++    if (disk_number >= 0 || strncmp(input, "/dev/", 5) == 0) {
++        mac_disk_t disk;
++        if (disk_number < 0 || mac_find_disk(disk_number, &disk) != 0)
++            return (RET_BAD_DEVICE);
++        strcpy(output, disk.path);
++        return (RET_OK);
++    } else
++        return (RET_ERR);
++#else
+     struct stat64 st;
+     int result = stat64(input, &st) == 0 ? RET_OK : RET_ERR;
+     if (result == RET_OK) { /* accept the input, only if it is a block device */
+@@ -410,4 +430,5 @@
+             strcpy(output, input);
+     }
+     return (result);
++#endif
+ }

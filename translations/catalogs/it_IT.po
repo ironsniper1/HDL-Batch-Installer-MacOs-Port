@@ -1,0 +1,1081 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-02-25 22:07-0300\n"
+"PO-Revision-Date: 2022-03-19 17:05+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.0.1\n"
+
+#: HDL_Batch_installerMain.cpp:370
+msgid "&File"
+msgstr "&File"
+
+#: HDL_Batch_installerMain.cpp:394
+msgid "*.KELF"
+msgstr "*.KELF"
+
+#: Config.cpp:136
+msgid "+OPL"
+msgstr "+OPL"
+
+#: HDL_Batch_installerMain.cpp:291
+msgid "?"
+msgstr "?"
+
+#: HDL_Batch_installerMain.cpp:841
+msgid "A game with this name is already installed"
+msgstr "Un gioco"
+
+#: HDL_Batch_installerMain.cpp:1585
+msgid ""
+"A local database already exists.\n"
+"Downloading the database from the repository will delete the old one...\n"
+"\n"
+" Continue?"
+msgstr ""
+"E’ stato rilevato un database locale già presente.\n"
+"Scaricare un nuovo database dalla repository cancellerà il precedente.\n"
+"\n"
+"Continuare?"
+
+#: HDL_Batch_installerMain.cpp:382
+msgid "About"
+msgstr "Info"
+
+#: HDL_Batch_installerMain.cpp:376
+msgid "About\tF1"
+msgstr "Info\tF1"
+
+#: About.cpp:57
+msgid ""
+"Alex Parrado:\n"
+"    For contributing with some Ideas"
+msgstr ""
+"Alex Parrado:\n"
+"     Per aver contribuito con alcune idee"
+
+#: DokanMan.cpp:82
+msgid "Available partitions"
+msgstr "Partizioni disponibili"
+
+#: ArtMan.cpp:75
+msgid "BG"
+msgstr "BG"
+
+#: HDL_Batch_installerMain.cpp:359
+msgid "Browse"
+msgstr "Sfoglia"
+
+#: ArtMan.cpp:104
+msgid "CFG"
+msgstr "CFG"
+
+#: ArtMan.cpp:109
+msgid "CHT"
+msgstr "CHT"
+
+#: ArtMan.cpp:77
+msgid "COV"
+msgstr "COV"
+
+#: ArtMan.cpp:79
+msgid "COV2"
+msgstr "COV2"
+
+#: HDL_Batch_installerMain.cpp:1668
+msgid ""
+"Can't find custom icons package\n"
+"\n"
+"Download now?"
+msgstr ""
+"Non trovo un pacchetto icone personalizzato.\n"
+"\n"
+"Vuoi scaricarlo ora?"
+
+#: HDL_Batch_installerMain.cpp:1690
+#, c-format
+msgid ""
+"Can't find the enviroment variable \"%s\" used to locate the Dokan Library\n"
+"\n"
+" It seems like Dokan was unproperly installed (or it isn't installed)\n"
+"\n"
+"Go to Dokan download website?"
+msgstr ""
+"Non trovo la variabile d'ambiente \"%s\" usata per localizzare la Libreria "
+"Dokan\n"
+"\n"
+"Dokan potrebbe non essere installato correttamente (o non installato)\n"
+"\n"
+"Vuoi visitare la pagina di download di Dokan?"
+
+#: Config.cpp:74
+msgid "Check for Updates"
+msgstr "Verifica gli aggiornamenti"
+
+#: DokanMan.cpp:93
+msgid "Choose device letter to mount  partition"
+msgstr "Scegli la lettera del device per montare la partizione"
+
+#: HDL_Batch_installerMain.cpp:1416
+msgid "Choose path to extract selected games"
+msgstr ""
+"Scegli la cartella di destinazione in cui estrarre i giochi selezionati"
+
+#: HDL_Batch_installerMain.cpp:1000
+msgid "Clear List??"
+msgstr "Vuoi azzerare l’elenco?"
+
+#: HDL_Batch_installerMain.cpp:252
+msgid "Clear list"
+msgstr "Reimposta"
+
+#: HDL_Batch_installerMain.cpp:374
+msgid "Config"
+msgstr "Configurazione"
+
+#: HDL_Batch_installerMain.cpp:219
+msgid "Connect"
+msgstr "Connetti"
+
+#: Component_error.cpp:41
+msgid "Contact the developer"
+msgstr "Contatta lo sviluppatore"
+
+#: HDL_Batch_installerApp.cpp:73
+#, c-format
+msgid ""
+"Couldn't find/load the 'HDLBinst' catalog for locale '%s'.\n"
+"The translation file must be placed here: \"Lang\\%s\\HDLBinst.mo\"\n"
+msgstr ""
+"Impossibile trovare/caricare il catalogo ‘HDLBinst’ per la lingua ‘%s’.\n"
+"Il file di traduzione va collocato nel seguente percorso: \"Lang\\%s"
+"\\HDLBinst.mo\"\n"
+
+#: About.cpp:51
+msgid "Created by El_isra (AKA: Matias Israelson)"
+msgstr "Creato da El_isra (AKA: Matias Israelson)"
+
+#: DokanMan.cpp:86
+msgid "Current HDD"
+msgstr "HDD corrente"
+
+#: Config.cpp:98
+msgid "Custom Icon Loader"
+msgstr "Carica icone personalizzate"
+
+#: Config.cpp:94
+msgid "Data Collection"
+msgstr "Data Collection"
+
+#: Config.cpp:112
+msgid "Default DMA"
+msgstr "DMA predefinito:"
+
+#: Config.cpp:128
+msgid "Default HDD letter"
+msgstr "Lettera HDD predefinita"
+
+#: Config.cpp:135
+msgid "Default OPL data partition name"
+msgstr "Partizione di default per OPL"
+
+#: Config.cpp:108
+msgid "Default game search path"
+msgstr "Cartella predefinita per la ricerca dei giochi"
+
+#: Config.cpp:114
+msgid ""
+"Determines wich DMA mode will be written to game APA Header.\n"
+"\n"
+"This feature is only usable for outdated software like HDLoader or MiniOPL"
+msgstr ""
+"Determina quale modalità DMA dovrà essere scritta nella Header APA del "
+"gioco.\n"
+"\n"
+"Questa funzione è utilizzabile solo per software datati come HDLoader o "
+"MiniOPL"
+
+#: HDL_Batch_installerMain.cpp:222
+msgid "Disconnect"
+msgstr "Disconnetti"
+
+#: DokanMan.cpp:79
+msgid "Dokan Manager"
+msgstr "Dokan Manager"
+
+#: ArtMan.cpp:73
+msgid "Download"
+msgstr "Download"
+
+#: HDL_Batch_installerMain.cpp:390
+msgid "Download Icons Package"
+msgstr "Scarica il Pacchetto icone"
+
+#: HDL_Batch_installerMain.cpp:402
+msgid "Download assets"
+msgstr "Scarica risorse"
+
+#: Component_error.cpp:42
+msgid "Download the program again"
+msgstr "Scarica nuovamente il programma"
+
+#: HDL_Batch_installerMain.cpp:392
+msgid "Downloads"
+msgstr "Download extra"
+
+#: ArtMan.cpp:260
+msgid "Downloads finished!"
+msgstr "Download completati!"
+
+#: ArtMan.cpp:70
+msgid "Downloads manager"
+msgstr "Download manager"
+
+#: Post_Install_Report.cpp:58
+msgid "Error code"
+msgstr "Codice di errore"
+
+#: Config.cpp:105
+msgid "External"
+msgstr "Esterno"
+
+#: HDL_Batch_installerMain.cpp:400
+msgid "Extract Game"
+msgstr "Estrai il gioco"
+
+#: Component_error.cpp:34
+msgid "FATAL ERROR"
+msgstr "ERRORE IRREVERSIBILE"
+
+#: ArtMan.cpp:114
+msgid "Fast Download"
+msgstr "Download Rapido"
+
+#: Post_Install_Report.cpp:44
+msgid "File "
+msgstr "File "
+
+#: DokanMan.cpp:100
+msgid "Free"
+msgstr "Free"
+
+#: HDL_Batch_installerMain.cpp:241 HDL_Batch_installerMain.cpp:298
+msgid "Game "
+msgstr "Gioco "
+
+#: HDL_Batch_installerMain.cpp:995
+msgid "Game list is already empty"
+msgstr "L’elenco dei giochi è già vuoto"
+
+#: HDL_Batch_installerMain.cpp:1522
+msgid ""
+"Game related operations can be used by selecting games from the list and "
+"right clicking them..."
+msgstr ""
+"E’ possibile accedere alle operazioni relative ai gioco selezionandolo "
+"dall’elenco col tasto destro del mouse."
+
+#: Config.cpp:151
+msgid "General"
+msgstr "Generale"
+
+#: HDL_Batch_installerMain.cpp:285
+msgid "Get List"
+msgstr "Ottieni la lista"
+
+#: About.cpp:47
+msgid "Get the Latest Version here:"
+msgstr "Scarica da qui l’ultima versione:"
+
+#: HDL_Batch_installerMain.cpp:360
+msgid "HDD Management"
+msgstr "Gestione HDD"
+
+#: HDL_Batch_installerMain.cpp:332
+msgid "HDD Manager"
+msgstr "HDD Manager"
+
+#: About.cpp:42 HDL_Batch_installerMain.cpp:556
+msgid "HDL Batch Installer"
+msgstr "HDL Batch Installer"
+
+#: HDL_Batch_installerApp.cpp:169
+msgid ""
+"HDL Batch Installer Has a game title database holding almost 15000 game "
+"titles (asociated to their respective ID's)\n"
+"\n"
+"This program is capable of collecting information regarding every game that "
+"you install that isn't registered on the database\n"
+"\n"
+" Do you wish to collaborate with our database allowing the program to report "
+"unregistered games?\n"
+"We will not collect personal information, only game ID's"
+msgstr ""
+"HDL Batch Installer sfrutta un database di giochi che contiene quasi 15000 "
+"titoli (associati ai rispettivi ID)\n"
+"\n"
+"Questo programma è in grado di raccogliere informazioni rispetto ad ogni "
+"gioco installato che non è registrato nel database\n"
+"\n"
+"Vuoi collaborare alla costruzione del nostro database permettendo al "
+"programma di raccogliere dati dei giochi non registrati?\n"
+"Non verranno raccolte informazioni personali, solo gli ID dei giochi."
+
+#: HDL_Batch_installerMain.cpp:835
+msgid "HDL-Dump reported \"Out of memory\"."
+msgstr "HDL-Dump segnala \"Memoria insufficiente\"."
+
+#: HDL_Batch_installerMain.cpp:1369
+msgid "Header Injection finished"
+msgstr "Iniezione dell'header completata"
+
+#: Config.cpp:90
+msgid "Hide game"
+msgstr "Nascondi il gioco"
+
+#: ArtMan.cpp:81
+msgid "ICO"
+msgstr "ICO"
+
+#: HDL_Batch_installerMain.cpp:305 Post_Install_Report.cpp:51
+msgid "ID"
+msgstr "ID"
+
+#: ArtMan.cpp:74
+msgid "Images"
+msgstr "Immagini"
+
+#: HDL_Batch_installerMain.cpp:408
+msgid "Information"
+msgstr "Informazioni:"
+
+#: HDL_Batch_installerMain.cpp:643
+msgid "Information:"
+msgstr "Informazioni:"
+
+#: HDL_Batch_installerMain.cpp:346
+msgid "Inject MBR"
+msgstr "Inietta MBR"
+
+#: HDL_Batch_installerMain.cpp:335
+msgid "Inject OPL Launcher"
+msgstr "Inietta Launcher OPL"
+
+#: HDL_Batch_installerMain.cpp:268 HDL_Batch_installerMain.cpp:358
+msgid "Install"
+msgstr "Installa"
+
+#: Config.cpp:85
+msgid "Installation features"
+msgstr "Dettagli di installazione"
+
+#: HDL_Batch_installerMain.cpp:744
+msgid "Installing"
+msgstr "Sto installando"
+
+#: Config.cpp:102
+msgid "Internal"
+msgstr "Interno"
+
+#: HDL_Batch_installerMain.cpp:1573
+msgid ""
+"KELF size is 0 bytes!\n"
+"It seems that this HDD had no MBR program installed...\n"
+"\n"
+"(or something went wrong)"
+msgstr ""
+"La dimensione del KELF è 0 bytes!\n"
+"Sembra che questo disco non abbia alcun MBR installato…\n"
+"\n"
+"(o qualcosa è andato storto)"
+
+#: ArtMan.cpp:83
+msgid "LAB"
+msgstr "LAB"
+
+#: ArtMan.cpp:85
+msgid "LGO"
+msgstr "LGO"
+
+#: Config.cpp:77
+msgid "Language"
+msgstr "Lingua"
+
+#: HDL_Batch_installerMain.cpp:628
+msgid "Loaded:"
+msgstr "Caricato:"
+
+#: HDL_Batch_installerMain.cpp:1568
+msgid ""
+"MBR extraction failed!!\n"
+"\n"
+"see console log to see error code..."
+msgstr ""
+"L’estrazione del MBR abortita!\n"
+"\n"
+"Controlla il console log per recuperare il codice di errore."
+
+#: HDL_Batch_installerMain.cpp:394
+msgid "MBR.KELF"
+msgstr "MBR.KELF"
+
+#: HDL_Batch_installerMain.cpp:319
+msgid "Media"
+msgstr "Supporto"
+
+#: HDL_Batch_installerMain.cpp:586
+msgid ""
+"MiniOPL is missing.\n"
+" you must get a copy of MiniOPL from the GitHub repo and place it back with "
+"the program before Installing games,\n"
+" otherwise... your PS2 games won't be executed from HDD-OSD"
+msgstr ""
+"MiniOPL è assente.\n"
+"Ottieni una copia di MiniOPL dal repository GitHub e inseriscila nel "
+"programma prima di installare i giochi,\n"
+"altrimenti… i tuoi giochi PS2 non verranno eseguiti dall’HDD-OSD "
+
+#: HDL_Batch_installerMain.cpp:339
+msgid "Modify Header"
+msgstr "Modifica Header"
+
+#: DokanMan.cpp:117
+msgid "Mount "
+msgstr "Monta"
+
+#: HDL_Batch_installerMain.cpp:349
+msgid "Mount hdd Partition"
+msgstr "Monta la partizione HDD"
+
+#: DokanMan.cpp:90
+msgid "Mount point"
+msgstr "Punto di montaggio"
+
+#: Config.cpp:144
+msgid "NBD Default IP adress"
+msgstr "Indirizzo IP predefinito NBD"
+
+#: HDL_Batch_installerMain.cpp:353
+msgid "NBD Driver manager"
+msgstr "Driver Manager NBD"
+
+#: Config.cpp:153
+msgid "NBD Server"
+msgstr "Server NBD"
+
+#: NDBMan.cpp:31
+msgid ""
+"NOTE: In order to properly install the driver you will need to start windows "
+"on secure mode"
+msgstr ""
+"N.b.: Al fine di installare correttamente il driver, dovrai riavviare "
+"Windows in modalità provvisoria"
+
+#: HDL_Batch_installerMain.cpp:1635
+msgid "No internet connection!"
+msgstr "Nessuna connessione ad internet!"
+
+#: Config.cpp:87
+msgid "OPL Launcher warnings"
+msgstr "Avvertimenti OPL Launcher"
+
+#: About.cpp:48 Component_error.cpp:40
+msgid "Official Github"
+msgstr "Github Ufficiale"
+
+#: HDL_Batch_installerMain.cpp:396
+msgid "Open File location"
+msgstr "Apri il percorso del file"
+
+#: DokanMan.cpp:128
+msgid "Open in explorer"
+msgstr "Apri in explorer"
+
+#: ArtMan.cpp:103
+msgid "Others"
+msgstr "Altro"
+
+#: Config.cpp:152
+msgid "PFSFUSE"
+msgstr "PFSFUSE"
+
+#: HDL_Batch_installerMain.cpp:632
+msgid "PS2 Games"
+msgstr "Giochi PS2"
+
+#: About.cpp:62
+msgid "PSX-Place Thread"
+msgstr "PSX-Place Thread"
+
+#: HDL_Batch_installerMain.cpp:368
+msgid "Quit\tAlt-F4"
+msgstr "Esci\tAlt-F4"
+
+#: HDL_Batch_installerMain.cpp:368
+msgid "Quit the application"
+msgstr "Esci dall’applicazione"
+
+#: Post_Install_Report.cpp:65
+msgid "Reason"
+msgstr "Ragione"
+
+#: HDL_Batch_installerMain.cpp:343
+msgid "Recover MBR"
+msgstr "Recupera MBR"
+
+#: HDL_Batch_installerMain.cpp:398
+msgid "Remove from List"
+msgstr "Rimuovi dalla lista"
+
+#: HDL_Batch_installerMain.cpp:405
+msgid "Rename"
+msgstr "Rinomina il gioco"
+
+#: HDL_Batch_installerMain.cpp:380
+msgid "Report Issue"
+msgstr "Segnala un problema"
+
+#: HDL_Batch_installerMain.cpp:1551
+#, c-format
+msgid "Report for [%s]"
+msgstr "Segnala per [%s]"
+
+#: About.cpp:55
+msgid ""
+"Rs1n: For the Creation of HDL Batch\n"
+"     (that project inspired me to make this GUI)"
+msgstr ""
+"Rs1n: per aver creato HDL Batch\n"
+"     (Il progetto che mi ha ispirato a sviluppare questa GUI) "
+
+#: ArtMan.cpp:87
+msgid "SCR"
+msgstr "SCR"
+
+#: ArtMan.cpp:89
+msgid "SCR2"
+msgstr "SCR2"
+
+#: Config.cpp:156
+msgid "Save Settings"
+msgstr "Salva le impostazioni"
+
+#: HDL_Batch_installerMain.cpp:246
+msgid "Search Games"
+msgstr "Cerca i giochi"
+
+#: HDL_Batch_installerMain.cpp:394
+msgid "Search MBR.KELF"
+msgstr "Cerca MBR.KELF"
+
+#: HDL_Batch_installerMain.cpp:210
+msgid "Search ps2 HDD's"
+msgstr "Cerca HDD PS2"
+
+#: HDL_Batch_installerMain.cpp:594
+msgid "Select your PS2 games"
+msgstr "Seleziona i tuoi giochi PS2"
+
+#: Config.cpp:65
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: HDL_Batch_installerMain.cpp:372
+msgid "Settings\tF2"
+msgstr "Impostazioni\tF2"
+
+#: HDL_Batch_installerMain.cpp:288
+msgid "Show Partition table"
+msgstr "Mostra la tabella delle partizioni"
+
+#: HDL_Batch_installerMain.cpp:376
+msgid "Show version and credits"
+msgstr "Mostra versione e crediti"
+
+#: Component_error.cpp:39
+msgid ""
+"Some Core components are Missing.\n"
+"  Download the program again from the official github. \n"
+"    If the error persists:\n"
+"      Contact the Developer or open a new issue at github"
+msgstr ""
+"Mancano alcuni componenti principali.\n"
+"  Scarica nuovamente il programma dalla pagina ufficiale GitHub.\n"
+"    Se l’errore persiste:\n"
+"      Contatta lo sviluppatore o apri una nuova segnalazione su github"
+
+#: About.cpp:61
+msgid ""
+"SpaceCoyote:\n"
+"   He made the default icon that get's injected into HDD-OSD"
+msgstr ""
+"SpaceCoyote:\n"
+"     Per aver creato l’icona di default immessa nell’HDD-OSD"
+
+#: About.cpp:54
+msgid "Special thanks to:"
+msgstr "Un ringraziamento speciale a:"
+
+#: Config.cpp:73
+msgid "Startup settings"
+msgstr "Impostazioni di avvio"
+
+#: Post_Install_Report.cpp:29
+msgid "The Following games couldn't be installed:"
+msgstr "I seguenti giochi non possono essere installati:"
+
+#: About.cpp:56
+msgid ""
+"The Testers:\n"
+"\n"
+"     HUN7ER | Salamander | My sister | Jtrex | Torres Kadher"
+msgstr ""
+"Tester:\n"
+"\n"
+"     HUN7ER | Salamander | My sister | Jtrex | Torres Kadher"
+
+#: HDL_Batch_installerMain.cpp:1648
+msgid "The download of the icons package failed!"
+msgstr "Il download del pacchetto icone non è andato a buon fine!"
+
+#: HDL_Batch_installerMain.cpp:1656
+msgid "The package extraction failed!"
+msgstr "L'estrazione del pacchetto non è andata a buon fine!"
+
+#: HDL_Batch_installerMain.cpp:1597
+msgid ""
+"The program is currently configured to use it's internal database.\n"
+"Change it on the settings menu in order to use the database you just "
+"downloaded"
+msgstr ""
+"Il programma è correntemente configurato per utilizzare il proprio database "
+"interno.\n"
+"Modificare la configurazione nel menu impostazioni per utilizzare il "
+"database scaricato."
+
+#: HDL_Batch_installerMain.cpp:832
+msgid "There is not enough space on the HDD to install this game"
+msgstr "Non c’è abbastanza spazio nel disco per installare questo gioco"
+
+#: HDL_Batch_installerApp.cpp:164
+#, c-format
+msgid ""
+"There's an update available for this program!\n"
+"\n"
+"Go to download page?\n"
+"\n"
+"Current version: [%s]\n"
+"Latest version: [%s]"
+msgstr ""
+"Un aggiornamento dell’applicazione è disponibile!\n"
+"\n"
+"Visitare la pagina di download?\n"
+"\n"
+"Versione corrente:[%s]\n"
+"Ultima versione: [%s]"
+
+#: HDL_Batch_installerMain.cpp:1203
+msgid "This HDD has no PS2 Games inside"
+msgstr "Questo HDD non contiene giochi PS2"
+
+#: HDL_Batch_installerMain.cpp:1755
+msgid ""
+"This is the first time you try to use NBD Server\n"
+"Keep in mind that you must disconnect the server when you finish using the "
+"Device\n"
+"Otherwise... There might be risk of HDD Damage"
+msgstr ""
+"Questa è la prima volta che provi ad utilizzare il Server NBD\n"
+"Ricorda che dovrai disconnettere il server quando finirai di utilizzare il "
+"Device\n"
+"Altrimenti...Potresti correre il rischio di danneggiare il tuo HDD"
+
+#: HDL_Batch_installerMain.cpp:1682
+msgid ""
+"This is the first time you use PFSFUSE\n"
+"\n"
+"PLEASE, Keep in mind that, if you mount a partition you must unmount it when "
+"you finish using this program, otherwise, you could corrupt the mounted "
+"partition or the whole HDD"
+msgstr ""
+"Questa è la prima volta che usi PFSFUSE\n"
+"\n"
+"Ricorda: se monti una partizione, devi smontarla quando finisci di "
+"utilizzare il programma, altrimenti potresti corrompere la partizione "
+"montata o l'intero HDD"
+
+#: HDL_Batch_installerApp.cpp:65
+msgid "This language is not supported by the system."
+msgstr "Questa lingua non è supportata dal sistema."
+
+#: HDL_Batch_installerMain.cpp:337
+msgid ""
+"This will inject OPL Launcher (boot.kelf on program folder) into every PS2 "
+"game found on this HDD.\n"
+"Usefull to install/update OPL Launcher into your games"
+msgstr ""
+"Verrà introdotto il Launcher OPL (il file “boot.kelf” nella cartella "
+"dell’applicazione) all’interno di ciascun gioco PS2 rilevato su questo HDD\n"
+"Utilizzare per installare o aggiornare il Launcher OPL nei vostri giochi."
+
+#: Config.cpp:101
+msgid "Title Database"
+msgstr "Database dei titoli"
+
+#: HDL_Batch_installerMain.cpp:1112
+msgid "Total: "
+msgstr "Totale: "
+
+#: DokanMan.cpp:125
+msgid "Transfer OPL files"
+msgstr "Trasferisci file OPL"
+
+#: About.cpp:64
+msgid ""
+"Translators:\n"
+"\n"
+"     Fabio Gaigher | HardLevel | Haker120 (a youkai of love)"
+msgstr ""
+"Traduttori:\n"
+"\n"
+"     Fabio Gaigher (Italiano) | HardLevel (Portoghese BR) | Haker120 (a "
+"youkai of love)"
+
+#: NDBMan.cpp:37
+msgid "Uninstall"
+msgstr "Disinstalla"
+
+#: DokanMan.cpp:120
+msgid "Unmount"
+msgstr "Smonta"
+
+#: HDL_Batch_installerMain.cpp:386
+msgid "Update HDL-Dump"
+msgstr "Aggiorna HDL-Dump"
+
+#: HDL_Batch_installerMain.cpp:384
+msgid "Update OPL Launcher"
+msgstr "Aggiorna Launcher OPL"
+
+#: HDL_Batch_installerMain.cpp:378
+msgid "Update Program"
+msgstr "Aggiorna il programma"
+
+#: HDL_Batch_installerMain.cpp:388
+msgid "Update game title database"
+msgstr "Database dei titoli"
+
+#: HDL_Batch_installerMain.cpp:274
+msgid "Use Database"
+msgstr "Usa il database"
+
+#: HDL_Batch_installerMain.cpp:215
+msgid "WNBD Server"
+msgstr "Server WNBD"
+
+#: HDL_Batch_installerMain.cpp:1293
+msgid ""
+"Warning\n"
+"\tCan't find boot.kelf\n"
+"\n"
+"Aborting APA Injection"
+msgstr ""
+"Attenzione!\n"
+"\t Impossibile trovare boot.kelf\n"
+"\n"
+"L’iniezione APA verrà annullata"
+
+#: Config.cpp:92
+msgid ""
+"When enabled, the program will install games using __. as partition prefix "
+"instead of PP.\n"
+"\n"
+"This will hide games from HDD-OSD.\n"
+"\n"
+"Also, this alternative prefix is required to launch games via OPL Launcher "
+"from PSBBN and PSX XMB menu"
+msgstr ""
+"Se abilitato, il programma installerà i giochi utilizzando __. come prefisso "
+"per la partizione al posto di PP.\n"
+"\n"
+"Questa operazione nasconderà i giochi da HDD-OSD.\n"
+"\n"
+"Inoltre, questo prefisso alternativo è necessario per avviare i giochi via "
+"OPL Launcher dai menu PSBBN e PSX XMB"
+
+#: HDL_Batch_installerMain.cpp:276
+msgid ""
+"When enabled, the program will try to automatically assign the original "
+"title for the games by searching the game ID on a database with more than "
+"14700 titles"
+msgstr ""
+"Quando abilitato, il programma tenterà di assegnare automaticamente i titoli "
+"originali dei giochi cercando l'ID corrispondente su un database di oltre "
+"14700 titoli"
+
+#: Config.cpp:96
+msgid ""
+"When this Feature is enabled, the program will send information to it's "
+"creator every time it installs a game whose region code isn't registered in "
+"the database"
+msgstr ""
+"Abilitando questa funzione, il programma invierà informazioni al suo autore "
+"ogni volta che verrò installato un gioco per il quale il Region Code non è "
+"registrato nel database"
+
+#: ArtMan.cpp:111
+msgid "Widescreen hacks for OPL"
+msgstr "Widescreen Hack per OPL"
+
+#: HDL_Batch_installerMain.cpp:960
+msgid "can't Load MBR.KELF"
+msgstr "Impossibile caricare MBR.KELF"
+
+#: HDL_Batch_installerMain.cpp:372
+msgid "configure program"
+msgstr "Configura il programma"
+
+#: HDL_Batch_installerMain.cpp:637
+msgid "discarded"
+msgstr "scartato"
+
+#: HDL_Batch_installerMain.cpp:69
+msgid "error"
+msgstr "Errore"
+
+#: HDL_Batch_installerMain.cpp:1306
+msgid ""
+"file boot.kelf is too big!\n"
+"\n"
+"it's size can't be larger than 2,031,616 bytes"
+msgstr ""
+"Il file boot.kelf è troppo grande!\n"
+"\n"
+"Le sue dimensioni non possono essere maggiori di 2,031,616 bytes"
+
+#: Component_error.cpp:41
+msgid "https://github.com/israpps"
+msgstr "https://github.com/israpps"
+
+#: About.cpp:48 Component_error.cpp:40
+msgid "https://github.com/israpps/HDL-Batch-installer"
+msgstr "https://github.com/israpps/HDL-Batch-installer"
+
+#: Component_error.cpp:42
+msgid "https://github.com/israpps/HDL-Batch-installer/releases"
+msgstr "https://github.com/israpps/HDL-Batch-installer/releases"
+
+#: About.cpp:62
+msgid "https://www.psx-place.com/resources/hdl-batch-installer.1173/"
+msgstr "https://www.psx-place.com/resources/hdl-batch-installer.1173/"
+
+#: NDBMan.cpp:35
+msgid "install"
+msgstr "Installa"
+
+#: HDL_Batch_installerMain.cpp:764
+msgid "installing: "
+msgstr "Sto installando: "
+
+#: HDL_Batch_installerMain.cpp:641
+msgid "invalid ISO's"
+msgstr "ISO non valida"
+
+#: HDL_Batch_installerMain.cpp:704
+msgid "no PS2 HDD's Found"
+msgstr "Non è stato rilevato alcun HDD PS2"
+
+#: HDL_Batch_installerMain.cpp:738
+msgid "no games selected for installation"
+msgstr "Nessun gioco selezionato per l’installazione"
+
+#: HDL_Batch_installerMain.cpp:837
+msgid "not a PlayStation 2 HDD."
+msgstr "non è un HDD Playstation 2."
+
+#: HDL_Batch_installerMain.cpp:312
+msgid "size (MB)"
+msgstr "Dimensione (MB)"
+
+#: DokanMan.cpp:106
+msgid "total"
+msgstr "Totale: "
+
+#: HDL_Batch_installerMain.cpp:228
+msgid "total:?GB | Free:?GB"
+msgstr "Totale:?GB | Libero:?GB"
+
+#: HDL_Batch_installerApp.cpp:74
+msgid "unknown"
+msgstr "Sconosciuto"
+
+#: HDL_Batch_installerMain.cpp:1115
+msgid "used: "
+msgstr "Utilizzato:"
+
+#: HDL_Batch_installerMain.cpp:70 HDL_Batch_installerMain.cpp:704
+msgid "warning"
+msgstr "Attenzione"
+
+#: HDL_Batch_installerMain.cpp:986
+msgid "work in progress"
+msgstr "Lavori in corso"
+
+#~ msgid "C:\\"
+#~ msgstr "C:\\"
+
+#~ msgid ""
+#~ "Can't determine media type\n"
+#~ " Please report this issue here:\n"
+#~ "https://github.com/israpps/HDL-Batch-installer/issues/2\n"
+#~ msgstr ""
+#~ "Non è possibile determinare il tipo di supporto\n"
+#~ "Si prega di segnalare il problema qui:\n"
+#~ "https://github.com/israpps/HDL-Batch-installer/issues/2\n"
+
+#~ msgid "DMA:"
+#~ msgstr "DMA:"
+
+#~ msgid "Debug Level"
+#~ msgstr "Livello Debug"
+
+#~ msgid "Game Name Database"
+#~ msgstr "Database dei titoli"
+
+#~ msgid ""
+#~ "HDL Dump found a game with same partition name!\n"
+#~ "\n"
+#~ "It seems that you are trying to install a game that's already installed "
+#~ "on the HDD\n"
+#~ "\n"
+#~ "In order to install the same game more than once time you will have to "
+#~ "disable title database and make sure that the game file name is different "
+#~ "than the installed game title..."
+#~ msgstr ""
+#~ "HDL Dump ha rilevato una partizione di gioco con lo stesso nome!\n"
+#~ "\n"
+#~ "E’ probabile che il gioco che stai provando ad installare sia già "
+#~ "presente sul disco.\n"
+#~ "\n"
+#~ "Per consentirti di installare lo stesso gioco più di una volta, dovrai "
+#~ "disabilitare il database dei titoli e assicurarti che il nome del file "
+#~ "del gioco che stai installando sia differente da quello già installato."
+
+#~ msgid "Hide Games from HDD-OSD"
+#~ msgstr "Nascondi i giochi da HDD-OSD"
+
+#~ msgid "MiniOPL Warnings"
+#~ msgstr "Avvisi da MiniOPL"
+
+#~ msgid "Tools"
+#~ msgstr "Strumenti"
+
+#~ msgid "Use custom icons"
+#~ msgstr "Usa le icone personalizzate"
+
+#~ msgid ""
+#~ "When activated, the program will attemp to load a custom icon for the "
+#~ "game that is being installed\n"
+#~ msgstr ""
+#~ "Quando attivato, il programma tenterà di scaricare un'icona "
+#~ "personalizzata per il gioco che sta installando\n"
+
+#~ msgid ""
+#~ "When this box is checked the program will Use a different partition "
+#~ "prefix \n"
+#~ " this means that, games installed this way will have a '+p.' prefix "
+#~ "instead of the original 'PP.' prefix\n"
+#~ " hiding them from HDD-OSD and PS2BBN"
+#~ msgstr ""
+#~ "Selezionando questa casella il programma utilizzerà un prefisso "
+#~ "differente per la partizione,\n"
+#~ "di conseguenza i giochi installati in questo modo avranno ‘+p.’ al posto "
+#~ "del prefisso originale ‘PP.’\n"
+#~ "e verranno nascosti dall’HDD-OSD e PS2BBM"
+
+#~ msgid "English"
+#~ msgstr "Inglese"
+
+#~ msgid "Espanol"
+#~ msgstr "Spagnolo"
+
+#~ msgid "Italiano"
+#~ msgstr "Italiano"
+
+#~ msgid "Portugues (br)"
+#~ msgstr "Portoghese (BR)"
+
+#~ msgid "System Default"
+#~ msgstr "Predefinita di sistema"
+
+#~ msgid "Local HDD"
+#~ msgstr "HDD locale"
+
+#~ msgid "Modify Game"
+#~ msgstr "Modifica il gioco"
+
+#~ msgid "Really?"
+#~ msgstr "Sicuro?"
+
+#~ msgid "debug"
+#~ msgstr "Debug"
+
+#~ msgid "sim"
+#~ msgstr "Sim"
+
+#~ msgid "Format"
+#~ msgstr "Formatta"
+
+#~ msgid "Label"
+#~ msgstr "Etichetta"
+
+#~ msgid "Installation simulator (CURRENTLY UNUSED)"
+#~ msgstr "Simulatore di installazioni (ATTUALMENTE NON IN USO)"
+
+#~ msgid "Rename game2"
+#~ msgstr "Rinomina il gioco2"
+
+#~ msgid ""
+#~ "when this box is checked the installation procedure is disabled \n"
+#~ " meaning that the Install button will only write the commands and print "
+#~ "them at the log screen \n"
+#~ "used for debugging purposes (mostly tracking errors on ISO data parsing"
+#~ msgstr ""
+#~ "Selezionando questa casella la procedura di installazione verrà "
+#~ "disabilitata, di conseguenza il pulsante di installazione si limiterà a "
+#~ "scrivere i comandi e li stamperà nella schermata di log.\n"
+#~ "\n"
+#~ "Utilizzare questa procedura per scopi di debug (principalmente per "
+#~ "tracciare gli errori rilevati dall’analisi delle ISO)"
+
+#~ msgid "Show info about this application"
+#~ msgstr "Mostra le informazioni su questa applicazione"
+
+#~ msgid "(wich inspired me to make this GUI)"
+#~ msgstr "(che mi ha ispirato per realizzare questa GUI)"
+
+#~ msgid "Also, the game name database of this project comes from gameid.txt"
+#~ msgstr ""
+#~ "Inoltre, il database dei titoli utilizzato da questo progetto proviene da "
+#~ "gameid.txt"
+
+#~ msgid "Fabio Gaigher"
+#~ msgstr "Fabio Gaigher (Italiano)"
+
+#~ msgid "The Testers:"
+#~ msgstr "I Tester:"
+
+#~ msgid "Translators:"
+#~ msgstr "Traduttori:"
